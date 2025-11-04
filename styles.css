@@ -1,0 +1,684 @@
+/* Base Styles (unchanged from your original) */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 97%;
+  height: 80px;
+  margin: 0 auto;
+  padding: 0 20px;
+  background-color: #fff;
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+  z-index: 1000;
+}
+
+/* Logo Styles (enhanced) */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  height: 70px;
+  width: auto;
+}
+
+
+.logo-icon {
+  height: 50px; /* Corrected: kept only one height */
+  width: auto;
+}
+
+.logo-text-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.brand-name {
+  font-family: 'Georgia', serif;
+  font-size: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-text .main {
+  color: var(--text-light);
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 5px;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.logo-text .sub {
+  text-align: center;
+  font-family:  'Segoe UI', sans-serif;
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: #333;
+  margin-top: -5px;
+}
+
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Navigation Styles (enhanced) */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+}
+
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 5px 0;
+  font-size: 16px;
+  align-items: center;
+  font-family: 'Marcellus', serif;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+  color: #E1C16E;
+}
+
+/* Underline animation */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.appointment-btn {
+  margin-top: 1px;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #D4B15F;
+  color: white;
+  text-decoration: none;
+}
+
+/* Fixed low contrast issue on hover by setting background and text color to visible contrast */
+.appointment-btn:hover {
+  background-color: #333; /* Changed from white to dark */
+  color: #f0fdfb; /* Light color is fine on dark background */
+}
+
+/* Remove underline effect from BOOKAPPOINTMENT */
+.nav-links li:nth-last-child(2) a::after {
+  display: none;
+}
+
+.user-section {
+  display: flex;
+  align-items: center; /* Fixed invalid 'right' to 'center' */
+  gap: 25px;
+  margin-left: 120px;
+}
+
+.spacer {
+  flex-grow: 10; /* Pushes everything after it to the right */
+}
+
+.user-icon {
+  height: 30px; /* Or 40px based on your navbar height */
+  width: 30px;
+  object-fit: contain;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+  }
+}
+
+.testimonials {
+  background-color: #f9f6ef;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.testimonial-heading {
+  font-size: 36px;
+  color: #d4b15f;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.testimonial-subtitle {
+  font-size: 18px;
+  color: #5a5a5a;
+  margin-bottom: 40px;
+}
+
+.testimonial-box {
+  background-color: #ffffff;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-quote {
+  font-style: italic;
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.testimonial-author {
+  font-weight: bold;
+  color: #888;
+}
+
+.border-box {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 1000px;
+  margin: 40px auto;
+  box-sizing: border-box;
+}
+
+/* Dropdown Menu for Services */
+.nav-links li.dropdown {
+  position: relative;
+}
+
+.nav-links li .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background-color: #fff;
+  min-width: 160px;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 9999;
+}
+
+.nav-links li .dropdown-content a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.nav-links li .dropdown-content a:hover {
+  background-color: #f5f5f5;
+  color: #E1C16E;
+}
+
+.nav-links li.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.wellness-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap; /* Make it responsive */
+}
+
+.border-box h2 {
+  text-align: left;
+  color: black;
+  font-size: 1.5rem;
+  font-family: 'Georgia', serif;
+  margin-bottom: 20px;
+}
+
+.border-box p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.text {
+  flex: 2;
+}
+
+.img {
+  max-width: 250px;
+  border-radius: 8px;
+  height: auto;
+  text-align: right;
+  margin-top: 100px;
+}
+
+h2 {
+  text-align: left;
+  font-family: 'Playfair Display', serif; 
+  font-weight: 50;
+  letter-spacing: 1px;
+}
+
+button {
+  margin-top: 50px;
+  align-items: center;
+  color: black;
+  padding: 10px 20px;
+  border: 2px solid black;  /* Black border */
+  border-radius: 5px;        /* Optional: rounded corners */
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #E1C16E;
+}
+
+h3 {
+  font-family: 'Playfair Display', serif; 
+  font-weight: 50;
+  letter-spacing: 1px;
+  text-align: center;
+  text-transform: uppercase;
+  color: black;           
+}
+
+.wellness-topics {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px 10%;
+  background-color: #fff;
+}
+
+.topic {
+  text-align: center;
+  max-width: 300px;
+}
+
+.topic img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.topic img:hover {
+  transform: scale(1.05);
+}
+
+.topic h3 {
+  margin-top: 15px;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+  color: #111;
+  letter-spacing: 1px;
+}
+
+.hero-video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.custom-font {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+h1 { 
+  text-align: center;
+  color:  black;
+}
+
+#special-paragraph {
+  font-size: 17px;
+  color: #333;
+  padding-left: 100px;
+  text-align: center;
+}
+
+.slogan-heading {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #E1C16E; 
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 20px;
+}
+
+.footer {
+  background-color: #E1C16E;
+  color: black;
+  padding: 40px 20px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+  flex: 1 1 300px;
+}
+
+.footer h3, .footer h4 {
+  margin-bottom: 15px;
+}
+
+.footer p, .footer ul, .footer li, .footer a {
+  color: black;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: black;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid  #E1C16E;
+  padding-top: 10px;
+  font-size: 0.85rem;
+}
+
+.about-us {
+  padding: 50px 20px;
+  background-color: #f8fff8;
+  color: #333;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.8;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-container h1 {
+  font-size: 2.5rem;
+  color:  #333;
+  margin-bottom: 20px;
+}
+
+.about-container h2 {
+  font-size: 1.5rem;
+  color:  #E1C16E;
+  margin-top: 30px;
+}
+
+.about-container ul {
+  padding-left: 20px;
+}
+
+.about-container li {
+  margin-bottom: 10px;
+}
+
+.colored-border-box {
+  border: 6px solid #E1C16E; 
+  padding: 20px;
+  border-radius: 8px;
+  width: 50%;
+  margin: 20px auto;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Optional shadow */
+}
+
+.about-container ul {
+  padding-left: 20px;
+}
+
+.about-container li {
+  margin-bottom: 10px;
+}
+
+.unique-section {
+  background-color: #f5f9f6;
+  padding: 40px;
+  border-radius: 10px;
+  width: 80%;
+  margin: 30px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.unique-section h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #E1C16E;
+  margin-bottom: 25px;
+}
+
+.unique-section ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.unique-section ul li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.unique-section ul li::before {
+  color: #666;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-size: 16px;
+}
+
+/* Fixed typo in color: changed blackE to black */
+.unique-heading {
+  text-align: center;
+  color: black; /* Corrected color */
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.unique-heading:after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #E1C16E;
+  margin: 1rem auto 0;
+}
+
+.unique-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.feature-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(46, 139, 87, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-top: 4px solid #E1C16E;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(46, 139, 87, 0.15);
+}
+
+/* Icons */
+.feature-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+/* Text styling */
+.feature-card h3 {
+  color: black;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.unique-section {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .unique-features {
+    grid-template-columns: 1fr;
+  }
+  
+  .unique-heading {
+    font-size: 2rem;
+  }
+}
+
+.team-section {
+  padding: 60px 20px;
+  background-color: #f5f9f6;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.team-section h2 {
+  font-size: 32px;
+  color: #E1C16E;
+  margin-bottom: 20px;
+}
+
+.team-intro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.team-member {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.team-member img {
+  width: 100%;
+  height: auto;
+}
+
+.team-member h3 {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #333;
+}
+
+.team-member p {
+  font-size: 16px;
+  color: #666;
+}

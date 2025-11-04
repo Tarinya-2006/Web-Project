@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Client Dashboard | GreenLife Wellness</title>
+  <link rel="stylesheet" href="/greenlife_wellness/css/dashboard.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo"> GreenLife Wellness</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="book_appointment.php">Book Appointment</a></li>
+        <li><a href="my_inquiries.php">Inquiries</a></li>
+        <li><a href="logout.php" class="logout-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome, <?php echo htmlspecialchars($username); ?> </h1>
+    <p>Your wellness journey starts here.</p>
+  </section>
+
+  <!-- Dashboard Cards -->
+  <section class="cards-container">
+    <div class="card">
+      <h3>Appointments</h3>
+      <p>2 scheduled</p>
+      <a href="appointments.php">View Appointments</a>
+    </div>
+    <div class="card">
+      <h3>Wellness Programs</h3>
+      <p>1 active</p>
+      <a href="#">View Programs</a>
+    </div>
+    <div class="card">
+      <h3>Messages</h3>
+      <p>1 new</p>
+      <a href="my_inquiries.php">View</a>
+    </div>
+  </section>
+
+</body>
+</html>

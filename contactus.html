@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic metadata -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contact Us - Green Life Wellness Center</title>
+
+    <!-- Linking CSS stylesheets -->
+    <link rel="stylesheet" href="/greenlife_wellness/css/styles.css">
+    <link rel="stylesheet" href="/greenlife_wellness/css/style.css">
+</head>
+
+<body>
+    <!-- Header section with logo and navigation -->
+    <header class="header">
+      <div class="logo-container">
+        <!-- Logo image -->
+        <img src="images/wellness.png" alt="Logo" class="logo-icon">
+        <!-- Logo text -->
+        <div class="logo-text">
+          <span class="main">GREEN LIFE</span>
+          <span class="sub">WELLNESS CENTER</span>
+        </div>
+      </div>
+      
+      <!-- Navigation menu -->
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="greenlife.html">HOME</a></li>
+          <li><a href="about.html">ABOUT US</a></li>
+
+          <!-- Services dropdown -->
+          <li class="dropdown">
+            <a href="services.html">SERVICES</a>
+            <div class="dropdown-content">
+              <a href="ayurveda.html">Ayurveda</a>
+              <a href="wellness.html">Wellness</a>
+            </div>
+          </li>
+
+          <li><a href="contactus.html">CONTACT US</a></li>
+        </ul>  
+
+        <!-- Spacer and user action buttons -->
+        <div class="spacer">
+          <div class="user-section">
+            <ul class="nav-links">
+              <a href="login.html" class="register-btn">SIGN IN</a>
+              <a href="bookappointment.html" class="appointment-btn">BOOK APPOINTMENT</a>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Space below header -->
+    </br></br></br>
+
+    <!-- Introductory section for contact page -->
+    <section class="contact-intro">
+      <h1>Get in Touch with Green Life Wellness Center</h1>
+      <p>
+        At Green Life Wellness Center, your well-being is our priority. Whether you're seeking personalized wellness treatments, 
+        need assistance with booking an appointment, or simply have questions about our services, we're here to help. 
+        Use the contact form below or reach out to us directly—we'd love to hear from you and guide you on your journey to better health and balance.
+      </p>
+    </section>  
+
+    <main>
+      <!-- Container for contact info and form -->
+      <section class="contact-container">
+
+        <!-- Contact information section -->
+        <div class="contact-info">
+          <h2>Contact Information</h2>
+          <p><strong>Address:</strong> Wellness Street, Colombo, Sri Lanka</p>
+          <p><strong>Phone:</strong> +94 71 234 5678</p>
+          <p><strong>Email:</strong> info@greenlifewellness.com</p>
+          <p><strong>Hours:</strong> Mon - Sat: 9:00 AM – 7:00 PM</p>
+        </div>
+
+        <!-- Contact form for sending messages -->
+        <div class="contact-form">
+          <h2>Send Us a Message</h2>
+          <form action="/greenlife_wellness/php/send_contact.php" method="POST">
+            <!-- User's name input -->
+            <input type="text" name="name" placeholder="Your Name" required />
+            <!-- User's email input -->
+            <input type="email" name="email" placeholder="Your Email" required />
+            <!-- Subject input -->
+            <input type="text" name="subject" placeholder="Subject" required />
+            <!-- Message textarea -->
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <!-- Submit button -->
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Embedded Google Map showing the location -->
+      <iframe 
+        class="map"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126743.69273588778!2d79.786164!3d6.927079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2596dd6a70e1d%3A0xe5e0b087d0b0cabc!2sColombo!5e0!3m2!1sen!2slk!4v1718042762156!5m2!1sen!2slk"
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer">
+      <div class="footer-container">
+
+        <!-- About information in footer -->
+        <div class="footer-about">
+          <h3 style="text-align: left;">GreenLife Wellness Center</h3>
+          <p>Promoting holistic health through ancient Ayurvedic practices and modern wellness solutions. Your journey to balance starts here.</p>
+        </div>
+
+        <!-- Quick navigation links -->
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="greenlife.html">Home</a></li>
+            <li><a href="wellness.html">Wellness</a></li>
+            <li><a href="ayurveda.html">Ayurveda</a></li>
+            <li><a href="bookappointment.html">Book Appointment</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact info in footer -->
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>Colombo, Sri Lanka</p>
+          <p>+94 77 123 4567</p>
+          <p>info@greenlifewellness.lk</p>
+        </div>
+      </div>
+
+      <!-- Footer copyright -->
+      <div class="footer-bottom">
+        <p>© 2025 GreenLife Wellness Center. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+</body>
+</html>

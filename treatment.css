@@ -1,0 +1,173 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffdf7; /* off-white background */
+}
+
+/* Treatment section container: flex layout with spacing and wrapping */
+.treatment-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%; /* top-bottom 60px, left-right 10% */
+    gap: 40px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #eee; /* light separator line */
+}
+
+/* For every even treatment-section: reverse flex order and background color */
+.treatment-section:nth-child(even) {
+    flex-direction: row-reverse;
+    background-color: #f9f5eb; /* light cream background */
+}
+
+/* Images inside treatment-section take 45% width and keep aspect ratio */
+.treatment-section img {
+    width: 45%;
+    object-fit: cover;
+}
+
+/* Text content within treatment section */
+.treatment-text {
+    flex: 1; /* take remaining space */
+}
+
+/* Treatment text heading */
+.treatment-text h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Paragraph styling inside treatment text */
+.treatment-text p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Generic section container similar to treatment section */
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Images inside generic section */
+.section img {
+    width: 45%;
+}
+
+/* Text container inside generic section */
+.text {
+    flex: 1;
+}
+
+/* Heading inside generic section */
+.text h2 {
+    font-size: 30px;
+    color: #333;
+}
+
+/* Paragraph inside generic section */
+.text p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Links inside generic text sections styled as buttons */
+.text a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background: #E1C16E; /* gold color */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Links inside treatment-text specifically styled similarly */
+.treatment-text a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #E1C16E;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Hover effect for treatment-text links */
+.treatment-text a:hover {
+    background-color: #c9a854; /* darker gold */
+}
+
+/* Banner container spanning full width and fixed height */
+.banner {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* Banner heading with semi-transparent dark background */
+.banner h1 {
+    font-size: 3rem;
+    background-color: rgba(0, 0, 0, 0.4); /* translucent black */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Main content wrapper with max width and padding */
+.content {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Introductory text container, centered */
+.intro-text {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Intro heading */
+.intro-text h2 {
+    color: black;
+    font-size: 28px;
+}
+
+/* Intro paragraph */
+.intro-text p {
+    font-size: 17px;
+    color: #333;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 20px auto 0;
+}
+
+/* Appointment button styling */
+.appointment-btn {
+    margin-top: 1px;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #D4B15F; /* goldish background */
+    color: white;
+    text-decoration: none;
+}
+
+/* Hover effect for appointment button */
+.appointment-btn:hover {
+    background-color: black;
+    color: #f0fdfb; /* light mint color */
+}

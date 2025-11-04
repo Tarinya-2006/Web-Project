@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Appointment | GreenLife Wellness</title>
+  
+  <!-- Google Fonts: Inter for clean typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  
+  <!-- External stylesheet for appointment page -->
+  <link rel="stylesheet" href="/greenlife_wellness/css/appointment.css" />
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- Page heading -->
+    <h2>Book Your Appointment</h2>
+
+    <!-- Appointment booking form -->
+    <!-- Sends POST request to the PHP script that will handle appointment booking -->
+    <form action="php/bookappointment.php" method="POST">
+      
+      <!-- Therapist selection dropdown -->
+      <label for="therapist_id">Select Therapist:</label>
+      <select id="therapist_id" name="therapist_id" required>
+        <option value="">-- Choose Therapists --</option>
+        <option value="14">Dr. Anjali Perera</option>
+        <option value="8">Mr. Santhush Silva</option>
+        <option value="12">Ms. Dilani Wijesekara</option>
+      </select>
+      
+      <!-- Wellness service selection dropdown -->
+      <label for="service_id">Select Wellness Service:</label>
+      <select id="service_id" name="service_id" required>
+        <option value="">-- Choose Service --</option>
+        <option value="1">Ayurvedic Therapy</option>
+        <option value="2">Yoga & Meditation Classes</option>
+        <option value="3">Nutrition and Diet Consultation</option>
+        <option value="4">Physiotherapy</option>
+        <option value="5">Massage Therapy</option>
+        <option value="6">Herbal Treatments</option>
+        <option value="7">Oil Foot Massage</option>
+        <option value="8">Netra Tarpana</option>
+        <option value="9">Wellness Consultant</option>
+      </select>
+      
+      <!-- Date picker for appointment date -->
+      <label for="appointment_date">Appointment Date:</label>
+      <input type="date" id="appointment_date" name="appointment_date" required />
+      
+      <!-- Time picker for appointment time -->
+      <label for="appointment_time">Appointment Time:</label>
+      <input type="time" id="appointment_time" name="appointment_time" required />
+      
+      <!-- Optional notes or special requests -->
+      <label for="notes">Additional Notes:</label>
+      <textarea id="notes" name="notes" rows="3" placeholder="Any special requirements or comments (optional)"></textarea>
+      
+      <!-- Submit button -->
+      <button type="submit">Confirm Appointment</button>
+      
+      <!-- Reminder note for users -->
+      <p class="note">Please ensure all details are correct before submitting.</p>
+    </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  
+  <!-- Linking CSS stylesheets for form styling and overall site styling -->
+  <link rel="stylesheet" href="/greenlife_wellness/css/forms.css">
+  <link rel="stylesheet" href="/greenlife_wellness/css/styles.css">
+
+  <title>Green Life Wellness - Register</title>
+</head>
+<body>
+  <!-- Header section with logo and navigation -->
+  <header class="header">
+    <div class="logo-container">
+      <!-- Logo image -->
+      <img src="images/wellness.png" alt="Logo" class="logo-icon">
+      <!-- Logo text -->
+      <div class="logo-text">
+        <span class="main">GREEN LIFE</span>
+        <span class="sub">WELLNESS CENTER</span>
+      </div>
+    </div>
+    
+    <!-- Navigation bar -->
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="greenlife.html">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+
+        <!-- Services dropdown -->
+        <li class="dropdown">
+          <a href="services.html">SERVICES</a>
+          <div class="dropdown-content">
+            <a href="ayurveda.html">Ayurveda</a>
+            <a href="wellness.html">Wellness</a>
+          </div>
+        </li>
+
+        <li><a href="contactus.html">CONTACT US</a></li>
+      </ul>  
+
+      <!-- Spacer and user section for sign-in and booking -->
+      <div class="spacer">
+        <div class="user-section">
+          <ul class="nav-links">
+            <a href="login.html" class="register-btn">SIGN IN</a>
+            <a href="bookappointment.html" class="appointment-btn">BOOK APPOINTMENT</a>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Spacing below header -->
+  </br></br></br>
+
+  <!-- Background and container for the registration form -->
+  <div class="login-background">
+    <div class="form-container">
+
+      <!-- Registration box -->
+      <div class="register-box">
+        <h2>Register</h2>
+
+        <!-- Registration form: collects username, email, password, and user role -->
+        <form action="php/register.php" method="POST">
+          <!-- Username input -->
+          <input type="text" name="username" placeholder="Username" required>
+
+          <!-- Email input -->
+          <input type="email" name="email" placeholder="Email" required>
+
+          <!-- Password input -->
+          <input type="password" name="password" placeholder="Password" required>
+
+          <!-- Dropdown for selecting user role -->
+          <select name="role" required>
+            <option value="">Select Role</option>
+            <option value="client">Client</option>
+            <option value="therapist">Therapist</option>
+            <option value="admin">Admin</option>
+          </select>
+
+          <!-- Submit button -->
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer section -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- About the wellness center -->
+      <div class="footer-about">
+        <h3 style="text-align: left;">GreenLife Wellness Center</h3>
+        <p>Promoting holistic health through ancient Ayurvedic practices and modern wellness solutions. Your journey to balance starts here.</p>
+      </div>
+
+      <!-- Quick navigation links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="greenlife.html">Home</a></li>
+          <li><a href="wellness.html">Wellness</a></li>
+          <li><a href="ayurveda.html">Ayurveda</a></li>
+          <li><a href="bookappointment.html">Book Appointment</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact information -->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Colombo, Sri Lanka</p>
+        <p>+94 77 123 4567</p>
+        <p>info@greenlifewellness.lk</p>
+      </div>
+
+    </div>
+
+    <!-- Footer bottom copyright -->
+    <div class="footer-bottom">
+      <p>© 2025 GreenLife Wellness Center. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

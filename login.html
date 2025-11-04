@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GreenLife Wellness - Login</title>
+    
+    <!-- Link to main styles and form-specific styles -->
+    <link rel="stylesheet" href="/greenlife_wellness/css/styles.css">
+    <link rel="stylesheet" href="/greenlife_wellness/css/forms.css">
+</head>
+<body>
+
+  <!-- Header section with logo and navigation -->
+  <header class="header">
+    <div class="logo-container">
+      <!-- Logo image -->
+      <img src="images/wellness.png" alt="Logo" class="logo-icon">
+      <!-- Logo text -->
+      <div class="logo-text">
+        <span class="main">GREEN LIFE</span>
+        <span class="sub">WELLNESS CENTER</span>
+      </div>
+    </div>
+    
+    <!-- Navigation bar -->
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="greenlife.html">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+
+        <!-- Services dropdown menu -->
+        <li class="dropdown">
+          <a href="services.html">SERVICES</a>
+          <div class="dropdown-content">
+            <a href="ayurveda.html">Ayurveda</a>
+            <a href="wellness.html">Wellness</a>
+          </div>
+        </li>
+
+        <li><a href="contactus.html">CONTACT US</a></li>
+      </ul>  
+
+      <!-- User actions: Sign In and Book Appointment -->
+      <div class="spacer">
+        <div class="user-section">
+          <ul class="nav-links">
+            <a href="login.html" class="register-btn">SIGN IN</a>
+            <a href="bookappointment.html" class="appointment-btn">BOOK APPOINTMENT</a>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Spacing after header -->
+  </br></br></br>
+
+  <!-- Background wrapper for login form -->
+  <div class="login-background">
+    <div class="form-container">
+
+      <!-- Login form box -->
+      <div class="form-box">
+        <h2>LOGIN</h2>
+
+        <!-- Login form: sends username and password to PHP backend -->
+        <form action="/greenlife_wellness/php/login.php" method="POST">
+          <!-- Username input -->
+          <input type="text" name="username" placeholder="Enter Username" required />
+
+          <!-- Password input -->
+          <input type="password" name="password" placeholder="Enter Password" required />
+
+          <!-- Login button with alert function on click -->
+          <button onclick="myFunction()">Login</button>
+
+          <!-- Link to registration page for new users -->
+          <p>Don't have an account? <a href="registration.html">Register here</a>.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript alert on login button click -->
+  <script>
+    function myFunction() {
+      alert("Login Successful!");
+    }
+  </script>
+
+  <!-- Footer section -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- About section -->
+      <div class="footer-about">
+        <h3 style="text-align: left;">GreenLife Wellness Center</h3>
+        <p>Promoting holistic health through ancient Ayurvedic practices and modern wellness solutions. Your journey to balance starts here.</p>
+      </div>
+
+      <!-- Quick navigation links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="greenlife.html">Home</a></li>
+          <li><a href="wellness.html">Wellness</a></li>
+          <li><a href="ayurveda.html">Ayurveda</a></li>
+          <li><a href="bookappointment.html">Book Appointment</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact information -->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Colombo, Sri Lanka</p>
+        <p>+94 77 123 4567</p>
+        <p>info@greenlifewellness.lk</p>
+      </div>
+
+    </div>
+
+    <!-- Footer copyright -->
+    <div class="footer-bottom">
+      <p>© 2025 GreenLife Wellness Center. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
